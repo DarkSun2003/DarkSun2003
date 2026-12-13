@@ -1,86 +1,206 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Ogunnowo Oludare (DarkSun2003) - Django and Full-Stack Software Engineer">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#080b12"/>
-      <stop offset="55%" stop-color="#0e1422"/>
-      <stop offset="100%" stop-color="#090d16"/>
+      <stop offset="0%" stop-color="#060910"/>
+      <stop offset="50%" stop-color="#0c1322"/>
+      <stop offset="100%" stop-color="#070a12"/>
     </linearGradient>
 
-    <radialGradient id="coronaGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#ffdfa0" stop-opacity="0.95"/>
-      <stop offset="34%" stop-color="#e8b974" stop-opacity="0.55"/>
-      <stop offset="62%" stop-color="#3b82f6" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#080b12" stop-opacity="0"/>
+    <radialGradient id="nebula" cx="78%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#e8b974" stop-opacity="0.16"/>
+      <stop offset="45%" stop-color="#1d4ed8" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#060910" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="coronaOuter" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe7b3" stop-opacity="0.96"/>
+      <stop offset="30%" stop-color="#e8b974" stop-opacity="0.62"/>
+      <stop offset="56%" stop-color="#d97706" stop-opacity="0.22"/>
+      <stop offset="78%" stop-color="#3b82f6" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#060910" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="coronaSwirl" cx="46%" cy="44%" r="52%">
+      <stop offset="0%" stop-color="#fff4d6" stop-opacity="0.88"/>
+      <stop offset="45%" stop-color="#f59e0b" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#060910" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- 3D shaded dark eclipsed sphere (subtle obsidian rim lighting for real 3D volume) -->
+    <radialGradient id="eclipseSphere" cx="32%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#141926"/>
+      <stop offset="45%" stop-color="#090c14"/>
+      <stop offset="88%" stop-color="#04060a"/>
+      <stop offset="100%" stop-color="#2c2418"/>
     </radialGradient>
 
     <radialGradient id="glint" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
-      <stop offset="35%" stop-color="#ffe2a8" stop-opacity="0.8"/>
+      <stop offset="28%" stop-color="#ffebb8" stop-opacity="0.88"/>
+      <stop offset="65%" stop-color="#e8b974" stop-opacity="0.28"/>
       <stop offset="100%" stop-color="#e8b974" stop-opacity="0"/>
     </radialGradient>
 
+    <linearGradient id="ringFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e8b974" stop-opacity="0.18"/>
+      <stop offset="35%" stop-color="#ffe5ad" stop-opacity="0.92"/>
+      <stop offset="70%" stop-color="#e8b974" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <linearGradient id="ringBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#e8b974" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#e8b974" stop-opacity="0.14"/>
+    </linearGradient>
+
     <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#e8b974"/>
-      <stop offset="65%" stop-color="#e8b974" stop-opacity="0.35"/>
+      <stop offset="65%" stop-color="#e8b974" stop-opacity="0.38"/>
       <stop offset="100%" stop-color="#e8b974" stop-opacity="0"/>
     </linearGradient>
 
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94a3b8" stroke-opacity="0.055" stroke-width="1"/>
     </pattern>
 
+    <!-- Clip paths for genuine 3D front/back orbital ring occlusion around the black eclipse sphere -->
+    <clipPath id="clipBackHalf">
+      <rect x="740" y="0" width="460" height="160"/>
+    </clipPath>
+    <clipPath id="clipFrontHalf">
+      <rect x="740" y="160" width="460" height="160"/>
+    </clipPath>
+
     <style>
-      .corona {
-        transform-origin: 960px 160px;
-        animation: pulse 5.5s ease-in-out infinite;
+      .corona-pulse {
+        transform-origin: 955px 160px;
+        animation: coronaPulse 4.8s ease-in-out infinite;
       }
-      .ring-spin {
-        transform-origin: 960px 160px;
-        animation: spin 38s linear infinite;
+      .corona-spin {
+        transform-origin: 955px 160px;
+        animation: slowSpin 26s linear infinite;
+      }
+      .corona-spin-rev {
+        transform-origin: 955px 160px;
+        animation: slowSpinRev 38s linear infinite;
       }
       .glint-flare {
-        transform-origin: 912px 116px;
-        animation: twinkle 4.2s ease-in-out infinite;
+        transform-origin: 907px 116px;
+        animation: flarePulse 3.6s ease-in-out infinite;
       }
-      @keyframes pulse {
-        0%, 100% { transform: scale(1); opacity: 0.92; }
-        50% { transform: scale(1.06); opacity: 1; }
+      .star-drift-1 {
+        animation: drift1 18s linear infinite;
       }
-      @keyframes spin {
+      .star-drift-2 {
+        animation: drift2 28s linear infinite;
+      }
+      .orbit-ring-tilt {
+        transform-origin: 955px 160px;
+        animation: ringFloat 6s ease-in-out infinite;
+      }
+      @keyframes coronaPulse {
+        0%, 100% { transform: scale(0.97); opacity: 0.9; }
+        50% { transform: scale(1.07); opacity: 1; }
+      }
+      @keyframes slowSpin {
         from { transform: rotate(0deg); }
         to { transform: rotate(360deg); }
       }
-      @keyframes twinkle {
-        0%, 100% { transform: scale(0.92); opacity: 0.85; }
-        50% { transform: scale(1.12); opacity: 1; }
+      @keyframes slowSpinRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes flarePulse {
+        0%, 100% { transform: scale(0.88); opacity: 0.85; }
+        50% { transform: scale(1.18); opacity: 1; }
+      }
+      @keyframes ringFloat {
+        0%, 100% { transform: rotate(-19deg); }
+        50% { transform: rotate(-15deg); }
+      }
+      @keyframes drift1 {
+        0%, 100% { transform: translate(0px, 0px); opacity: 0.55; }
+        50% { transform: translate(-14px, 6px); opacity: 0.9; }
+      }
+      @keyframes drift2 {
+        0%, 100% { transform: translate(0px, 0px); opacity: 0.35; }
+        50% { transform: translate(12px, -8px); opacity: 0.75; }
       }
     </style>
   </defs>
 
-  <!-- Background & Subtle Architectural Grid -->
+  <!-- Deep Space Background + Subtle Grid + Nebula Glow -->
   <rect width="1200" height="320" rx="14" fill="url(#bg)"/>
   <rect width="1200" height="320" rx="14" fill="url(#grid)"/>
-  <rect x="1" y="1" width="1198" height="318" rx="13" fill="none" stroke="#e8b974" stroke-opacity="0.22" stroke-width="1.5"/>
+  <rect width="1200" height="320" rx="14" fill="url(#nebula)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="13" fill="none" stroke="#e8b974" stroke-opacity="0.24" stroke-width="1.5"/>
 
-  <!-- Subtle Starfield on Right Half -->
-  <g fill="#dbeafe">
-    <circle cx="710" cy="54" r="1.2" opacity="0.5"/>
-    <circle cx="770" cy="108" r="1" opacity="0.35"/>
-    <circle cx="818" cy="44" r="1.4" opacity="0.55"/>
-    <circle cx="884" cy="272" r="1.1" opacity="0.4"/>
-    <circle cx="1095" cy="68" r="1.4" opacity="0.6"/>
-    <circle cx="1136" cy="142" r="1" opacity="0.4"/>
-    <circle cx="1108" cy="256" r="1.3" opacity="0.5"/>
-    <circle cx="745" cy="248" r="1.2" opacity="0.35"/>
+  <!-- Parallax Drifting Starfield -->
+  <g class="star-drift-1" fill="#e0f2fe">
+    <circle cx="685" cy="48" r="1.4"/>
+    <circle cx="755" cy="96" r="1.1"/>
+    <circle cx="822" cy="40" r="1.6"/>
+    <circle cx="888" cy="284" r="1.3"/>
+    <circle cx="1095" cy="56" r="1.7"/>
+    <circle cx="1148" cy="134" r="1.2"/>
+    <circle cx="1116" cy="264" r="1.5"/>
+    <circle cx="732" cy="252" r="1.3"/>
+  </g>
+  <g class="star-drift-2" fill="#fde68a">
+    <circle cx="712" cy="182" r="1.1"/>
+    <circle cx="798" cy="276" r="1.4"/>
+    <circle cx="1044" cy="36" r="1.2"/>
+    <circle cx="1162" cy="212" r="1.3"/>
+    <circle cx="1056" cy="288" r="1.1"/>
   </g>
 
-  <!-- Animated Dark Sun Solar Eclipse -->
+  <!-- 3D DARK SUN SOLAR ECLIPSE (Layered Back -> Sphere -> Front for True 3D Depth!) -->
   <g>
-    <circle class="corona" cx="960" cy="160" r="138" fill="url(#coronaGlow)"/>
-    <circle class="ring-spin" cx="960" cy="160" r="98" fill="none" stroke="#e8b974" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="6 10"/>
-    <circle cx="960" cy="160" r="68" fill="none" stroke="#f5d393" stroke-opacity="0.88" stroke-width="2.4"/>
-    <circle cx="960" cy="160" r="65" fill="#06080e"/>
-    <circle class="glint-flare" cx="912" cy="116" r="24" fill="url(#glint)"/>
+    <!-- Layer 1: Volumetric Solar Corona + Rotating Plasma Rays -->
+    <circle class="corona-pulse" cx="955" cy="160" r="146" fill="url(#coronaOuter)"/>
+    <ellipse class="corona-spin" cx="955" cy="160" rx="112" ry="86" fill="url(#coronaSwirl)" opacity="0.65"/>
+    <circle class="corona-spin-rev" cx="955" cy="160" r="96" fill="none" stroke="#e8b974" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="4 10 18 10"/>
+
+    <!-- Layer 2: Back Halves of Tilted 3D Orbital Rings (Pass BEHIND the Dark Sun Sphere!) -->
+    <g class="orbit-ring-tilt">
+      <g clip-path="url(#clipBackHalf)">
+        <ellipse cx="955" cy="160" rx="142" ry="42" fill="none" stroke="url(#ringBack)" stroke-width="2.4"/>
+        <ellipse cx="955" cy="160" rx="118" ry="33" fill="none" stroke="#7dd3fc" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="5 7"/>
+      </g>
+    </g>
+
+    <!-- Layer 3: Glowing Golden Corona Rim + 3D Shaded Black Lunar Sphere -->
+    <circle cx="955" cy="160" r="69" fill="none" stroke="#ffe19e" stroke-opacity="0.92" stroke-width="2.8"/>
+    <circle cx="955" cy="160" r="66" fill="url(#eclipseSphere)"/>
+    <!-- Subtle inner golden edge bounce on sphere curvature -->
+    <circle cx="955" cy="160" r="64.5" fill="none" stroke="#e8b974" stroke-opacity="0.25" stroke-width="1.5"/>
+
+    <!-- Layer 4: Front Halves of Tilted 3D Orbital Rings (Cross IN FRONT OF the Sphere!) -->
+    <g class="orbit-ring-tilt">
+      <g clip-path="url(#clipFrontHalf)">
+        <ellipse cx="955" cy="160" rx="142" ry="42" fill="none" stroke="url(#ringFront)" stroke-width="2.8"/>
+        <ellipse cx="955" cy="160" rx="118" ry="33" fill="none" stroke="#7dd3fc" stroke-opacity="0.52" stroke-width="1.3" stroke-dasharray="5 7"/>
+      </g>
+
+      <!-- Live 3D Orbiting Satellite Particles Tracing the Elliptical Ring -->
+      <circle r="4.2" fill="#fff4d6">
+        <animateMotion dur="6.5s" repeatCount="indefinite" path="M 813 160 A 142 42 0 1 1 1097 160 A 142 42 0 1 1 813 160"/>
+      </circle>
+      <circle r="9" fill="#e8b974" opacity="0.35">
+        <animateMotion dur="6.5s" repeatCount="indefinite" path="M 813 160 A 142 42 0 1 1 1097 160 A 142 42 0 1 1 813 160"/>
+      </circle>
+      <circle r="3" fill="#7dd3fc">
+        <animateMotion dur="9.2s" repeatCount="indefinite" path="M 1073 160 A 118 33 0 1 0 837 160 A 118 33 0 1 0 1073 160"/>
+      </circle>
+    </g>
+
+    <!-- Layer 5: Diamond-Ring Solar Flare Glint -->
+    <g class="glint-flare">
+      <circle cx="907" cy="116" r="28" fill="url(#glint)"/>
+      <line x1="883" y1="116" x2="931" y2="116" stroke="#fff7df" stroke-width="1.4" stroke-opacity="0.85"/>
+      <line x1="907" y1="92" x2="907" y2="140" stroke="#fff7df" stroke-width="1.4" stroke-opacity="0.85"/>
+    </g>
   </g>
 
   <!-- Left Typography Block -->

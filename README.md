@@ -67,6 +67,6 @@ Most of my day-to-day work focuses on **Python, Django 5, Django REST Framework,
 ### GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DarkSun2003&show_icons=true&hide_border=true&bg_color=0e1422&title_color=e8b974&icon_color=7dd3fc&text_color=cbd5e1" height="165" alt="DarkSun2003 GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=DarkSun2003&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0e1422&title_color=e8b974&icon_color=7dd3fc&text_color=cbd5e1" height="165" alt="DarkSun2003 GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarkSun2003&layout=compact&hide_border=true&bg_color=0e1422&title_color=e8b974&text_color=cbd5e1" height="165" alt="Top Languages" />
 </p>
