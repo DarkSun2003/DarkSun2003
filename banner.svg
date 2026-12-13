@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Ogunnowo Oludare (DarkSun2003) - Django and Full-Stack Software Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080b12"/>
+      <stop offset="55%" stop-color="#0e1422"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+
+    <radialGradient id="coronaGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffdfa0" stop-opacity="0.95"/>
+      <stop offset="34%" stop-color="#e8b974" stop-opacity="0.55"/>
+      <stop offset="62%" stop-color="#3b82f6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#080b12" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glint" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="35%" stop-color="#ffe2a8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#e8b974" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e8b974"/>
+      <stop offset="65%" stop-color="#e8b974" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#e8b974" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+
+    <style>
+      .corona {
+        transform-origin: 960px 160px;
+        animation: pulse 5.5s ease-in-out infinite;
+      }
+      .ring-spin {
+        transform-origin: 960px 160px;
+        animation: spin 38s linear infinite;
+      }
+      .glint-flare {
+        transform-origin: 912px 116px;
+        animation: twinkle 4.2s ease-in-out infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { transform: scale(1); opacity: 0.92; }
+        50% { transform: scale(1.06); opacity: 1; }
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes twinkle {
+        0%, 100% { transform: scale(0.92); opacity: 0.85; }
+        50% { transform: scale(1.12); opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Background & Subtle Architectural Grid -->
+  <rect width="1200" height="320" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="13" fill="none" stroke="#e8b974" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- Subtle Starfield on Right Half -->
+  <g fill="#dbeafe">
+    <circle cx="710" cy="54" r="1.2" opacity="0.5"/>
+    <circle cx="770" cy="108" r="1" opacity="0.35"/>
+    <circle cx="818" cy="44" r="1.4" opacity="0.55"/>
+    <circle cx="884" cy="272" r="1.1" opacity="0.4"/>
+    <circle cx="1095" cy="68" r="1.4" opacity="0.6"/>
+    <circle cx="1136" cy="142" r="1" opacity="0.4"/>
+    <circle cx="1108" cy="256" r="1.3" opacity="0.5"/>
+    <circle cx="745" cy="248" r="1.2" opacity="0.35"/>
+  </g>
+
+  <!-- Animated Dark Sun Solar Eclipse -->
+  <g>
+    <circle class="corona" cx="960" cy="160" r="138" fill="url(#coronaGlow)"/>
+    <circle class="ring-spin" cx="960" cy="160" r="98" fill="none" stroke="#e8b974" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="6 10"/>
+    <circle cx="960" cy="160" r="68" fill="none" stroke="#f5d393" stroke-opacity="0.88" stroke-width="2.4"/>
+    <circle cx="960" cy="160" r="65" fill="#06080e"/>
+    <circle class="glint-flare" cx="912" cy="116" r="24" fill="url(#glint)"/>
+  </g>
+
+  <!-- Left Typography Block -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">
+    <text x="64" y="88" fill="#e8b974" font-size="13" font-weight="600" letter-spacing="3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+      DARKSUN2003 / LAGOS, NIGERIA
+    </text>
+
+    <text x="64" y="148" fill="#f8fafc" font-size="48" font-weight="700" letter-spacing="1.5">
+      OGUNNOWO OLUDARE
+    </text>
+
+    <text x="64" y="190" fill="#cbd5e1" font-size="21" font-weight="400">
+      Django &amp; Full-Stack Software Engineer
+    </text>
+
+    <rect x="64" y="214" width="440" height="2" fill="url(#goldLine)"/>
+
+    <text x="64" y="252" fill="#94a3b8" font-size="13.5" font-weight="500" letter-spacing="0.8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+      Python  |  Django 5  |  DRF  |  PostgreSQL  |  Redis  |  React  |  TypeScript  |  HTMX
+    </text>
+  </g>
+</svg>
