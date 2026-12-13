@@ -13,7 +13,7 @@
 
 ### About Me
 
-I'm **Ogunnowo Oludare** (`DarkSun2003`), a backend and full-stack software engineer based in **Lagos, Nigeria**, studying Technology & Vocational Education at the **University of Lagos (UNILAG)**.
+I'm **Ogunnowo Oludare** (`DarkSun2003`), a backend and full-stack software engineer based in **Lagos, Nigeria**, and a Technology & Vocational Education graduate from the **University of Lagos (UNILAG)**.
 
 Most of my day-to-day work focuses on **Python, Django 5, Django REST Framework, PostgreSQL, Redis, React, TypeScript, and HTMX**. I build production web applications, REST APIs, custom security middleware, background worker pipelines, and interactive frontends.
 
