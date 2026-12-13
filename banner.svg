@@ -1,226 +1,237 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Ogunnowo Oludare (DarkSun2003) - Django and Full-Stack Software Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="DarkSun Studio - Ogunnowo Oludare - Django and Full-Stack Software Engineering">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060910"/>
-      <stop offset="50%" stop-color="#0c1322"/>
-      <stop offset="100%" stop-color="#070a12"/>
+    <!-- Pure Deep Obsidian Space Backdrop -->
+    <linearGradient id="spaceBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050507"/>
+      <stop offset="68%" stop-color="#060609"/>
+      <stop offset="100%" stop-color="#0a0705"/>
     </linearGradient>
 
-    <radialGradient id="nebula" cx="78%" cy="50%" r="48%">
-      <stop offset="0%" stop-color="#e8b974" stop-opacity="0.16"/>
-      <stop offset="45%" stop-color="#1d4ed8" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#060910" stop-opacity="0"/>
+    <!-- Wide Relativistic Atmospheric Glow -->
+    <radialGradient id="outerAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff0c2" stop-opacity="0.95"/>
+      <stop offset="28%" stop-color="#f59e0b" stop-opacity="0.58"/>
+      <stop offset="52%" stop-color="#c2590a" stop-opacity="0.22"/>
+      <stop offset="76%" stop-color="#6b2806" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="coronaOuter" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#ffe7b3" stop-opacity="0.96"/>
-      <stop offset="30%" stop-color="#e8b974" stop-opacity="0.62"/>
-      <stop offset="56%" stop-color="#d97706" stop-opacity="0.22"/>
-      <stop offset="78%" stop-color="#3b82f6" stop-opacity="0.1"/>
-      <stop offset="100%" stop-color="#060910" stop-opacity="0"/>
+    <!-- Gravitational Lensing Plasma Halo (Upper & Lower Bent Light) -->
+    <radialGradient id="lensingRing" cx="50%" cy="50%" r="50%">
+      <stop offset="54%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="62%" stop-color="#fff8dc" stop-opacity="0.96"/>
+      <stop offset="71%" stop-color="#f5b942" stop-opacity="0.88"/>
+      <stop offset="82%" stop-color="#d96b14" stop-opacity="0.46"/>
+      <stop offset="93%" stop-color="#7c2d06" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="coronaSwirl" cx="46%" cy="44%" r="52%">
-      <stop offset="0%" stop-color="#fff4d6" stop-opacity="0.88"/>
-      <stop offset="45%" stop-color="#f59e0b" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#060910" stop-opacity="0"/>
-    </radialGradient>
-
-    <!-- 3D shaded dark eclipsed sphere (subtle obsidian rim lighting for real 3D volume) -->
-    <radialGradient id="eclipseSphere" cx="32%" cy="30%" r="72%">
-      <stop offset="0%" stop-color="#141926"/>
-      <stop offset="45%" stop-color="#090c14"/>
-      <stop offset="88%" stop-color="#04060a"/>
-      <stop offset="100%" stop-color="#2c2418"/>
-    </radialGradient>
-
-    <radialGradient id="glint" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
-      <stop offset="28%" stop-color="#ffebb8" stop-opacity="0.88"/>
-      <stop offset="65%" stop-color="#e8b974" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#e8b974" stop-opacity="0"/>
-    </radialGradient>
-
-    <linearGradient id="ringFront" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e8b974" stop-opacity="0.18"/>
-      <stop offset="35%" stop-color="#ffe5ad" stop-opacity="0.92"/>
-      <stop offset="70%" stop-color="#e8b974" stop-opacity="0.68"/>
-      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.25"/>
+    <!-- Horizontal Relativistic Accretion Plasma Stream (Organic, NOT Saturn wire rings) -->
+    <linearGradient id="plasmaStream" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#9a3412" stop-opacity="0"/>
+      <stop offset="16%" stop-color="#ea7b1a" stop-opacity="0.55"/>
+      <stop offset="34%" stop-color="#fde68a" stop-opacity="0.96"/>
+      <stop offset="50%" stop-color="#fffbeb" stop-opacity="1"/>
+      <stop offset="68%" stop-color="#f5b942" stop-opacity="0.92"/>
+      <stop offset="86%" stop-color="#c2410c" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#7c2d12" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="ringBack" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.18"/>
-      <stop offset="50%" stop-color="#e8b974" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#e8b974" stop-opacity="0.14"/>
+    <linearGradient id="plasmaOuter" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#7c2d12" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#d97706" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#fbbf24" stop-opacity="0.72"/>
+      <stop offset="78%" stop-color="#b45309" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#451a03" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e8b974"/>
-      <stop offset="65%" stop-color="#e8b974" stop-opacity="0.38"/>
-      <stop offset="100%" stop-color="#e8b974" stop-opacity="0"/>
+    <!-- Pure Pitch-Black Spherical Event Horizon Core -->
+    <radialGradient id="eventHorizon" cx="46%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#010102"/>
+      <stop offset="78%" stop-color="#020203"/>
+      <stop offset="94%" stop-color="#080503"/>
+      <stop offset="100%" stop-color="#1a0f05"/>
+    </radialGradient>
+
+    <!-- Molten Gold Divider Line -->
+    <linearGradient id="goldRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5b942" stop-opacity="0.96"/>
+      <stop offset="70%" stop-color="#f5b942" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f5b942" stop-opacity="0"/>
     </linearGradient>
 
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94a3b8" stroke-opacity="0.055" stroke-width="1"/>
-    </pattern>
+    <!-- Soft Relativistic Glow Filters -->
+    <filter id="glowSoft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
 
-    <!-- Clip paths for genuine 3D front/back orbital ring occlusion around the black eclipse sphere -->
-    <clipPath id="clipBackHalf">
-      <rect x="740" y="0" width="460" height="160"/>
-    </clipPath>
-    <clipPath id="clipFrontHalf">
-      <rect x="740" y="160" width="460" height="160"/>
+    <filter id="glowTight" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="blurHeavy" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+
+    <clipPath id="bannerClip">
+      <rect width="1200" height="320" rx="14"/>
     </clipPath>
 
     <style>
-      .corona-pulse {
-        transform-origin: 955px 160px;
-        animation: coronaPulse 4.8s ease-in-out infinite;
+      .aura-breathe {
+        transform-origin: 940px 160px;
+        animation: auraBreathe 5.5s ease-in-out infinite;
       }
-      .corona-spin {
-        transform-origin: 955px 160px;
-        animation: slowSpin 26s linear infinite;
+      .lensing-spin-cw {
+        transform-origin: 940px 160px;
+        animation: spinCW 22s linear infinite;
       }
-      .corona-spin-rev {
-        transform-origin: 955px 160px;
-        animation: slowSpinRev 38s linear infinite;
+      .lensing-spin-ccw {
+        transform-origin: 940px 160px;
+        animation: spinCCW 32s linear infinite;
       }
-      .glint-flare {
-        transform-origin: 907px 116px;
-        animation: flarePulse 3.6s ease-in-out infinite;
+      .plasma-shimmer {
+        transform-origin: 940px 160px;
+        animation: plasmaShimmer 4.2s ease-in-out infinite;
       }
-      .star-drift-1 {
-        animation: drift1 18s linear infinite;
+      .stars-slow {
+        animation: starTwinkle 7s ease-in-out infinite;
       }
-      .star-drift-2 {
-        animation: drift2 28s linear infinite;
+      .stars-fast {
+        animation: starTwinkle 4.5s ease-in-out infinite reverse;
       }
-      .orbit-ring-tilt {
-        transform-origin: 955px 160px;
-        animation: ringFloat 6s ease-in-out infinite;
+      @keyframes auraBreathe {
+        0%, 100% { transform: scale(0.98); opacity: 0.88; }
+        50% { transform: scale(1.06); opacity: 1; }
       }
-      @keyframes coronaPulse {
-        0%, 100% { transform: scale(0.97); opacity: 0.9; }
-        50% { transform: scale(1.07); opacity: 1; }
-      }
-      @keyframes slowSpin {
+      @keyframes spinCW {
         from { transform: rotate(0deg); }
         to { transform: rotate(360deg); }
       }
-      @keyframes slowSpinRev {
+      @keyframes spinCCW {
         from { transform: rotate(360deg); }
         to { transform: rotate(0deg); }
       }
-      @keyframes flarePulse {
-        0%, 100% { transform: scale(0.88); opacity: 0.85; }
-        50% { transform: scale(1.18); opacity: 1; }
+      @keyframes plasmaShimmer {
+        0%, 100% { opacity: 0.88; transform: rotate(-8deg) scaleX(0.985); }
+        50% { opacity: 1; transform: rotate(-8deg) scaleX(1.02); }
       }
-      @keyframes ringFloat {
-        0%, 100% { transform: rotate(-19deg); }
-        50% { transform: rotate(-15deg); }
-      }
-      @keyframes drift1 {
-        0%, 100% { transform: translate(0px, 0px); opacity: 0.55; }
-        50% { transform: translate(-14px, 6px); opacity: 0.9; }
-      }
-      @keyframes drift2 {
-        0%, 100% { transform: translate(0px, 0px); opacity: 0.35; }
-        50% { transform: translate(12px, -8px); opacity: 0.75; }
+      @keyframes starTwinkle {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 0.92; }
       }
     </style>
   </defs>
 
-  <!-- Deep Space Background + Subtle Grid + Nebula Glow -->
-  <rect width="1200" height="320" rx="14" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="14" fill="url(#grid)"/>
-  <rect width="1200" height="320" rx="14" fill="url(#nebula)"/>
-  <rect x="1" y="1" width="1198" height="318" rx="13" fill="none" stroke="#e8b974" stroke-opacity="0.24" stroke-width="1.5"/>
+  <g clip-path="url(#bannerClip)">
+    <!-- Deep Obsidian Space Canvas -->
+    <rect width="1200" height="320" fill="url(#spaceBg)"/>
 
-  <!-- Parallax Drifting Starfield -->
-  <g class="star-drift-1" fill="#e0f2fe">
-    <circle cx="685" cy="48" r="1.4"/>
-    <circle cx="755" cy="96" r="1.1"/>
-    <circle cx="822" cy="40" r="1.6"/>
-    <circle cx="888" cy="284" r="1.3"/>
-    <circle cx="1095" cy="56" r="1.7"/>
-    <circle cx="1148" cy="134" r="1.2"/>
-    <circle cx="1116" cy="264" r="1.5"/>
-    <circle cx="732" cy="252" r="1.3"/>
-  </g>
-  <g class="star-drift-2" fill="#fde68a">
-    <circle cx="712" cy="182" r="1.1"/>
-    <circle cx="798" cy="276" r="1.4"/>
-    <circle cx="1044" cy="36" r="1.2"/>
-    <circle cx="1162" cy="212" r="1.3"/>
-    <circle cx="1056" cy="288" r="1.1"/>
-  </g>
+    <!-- Subtle Distant Starfield -->
+    <g class="stars-slow" fill="#e2e8f0">
+      <circle cx="48" cy="44" r="1.1"/>
+      <circle cx="142" cy="28" r="0.9"/>
+      <circle cx="290" cy="48" r="1.2"/>
+      <circle cx="436" cy="34" r="1.0"/>
+      <circle cx="578" cy="56" r="1.2"/>
+      <circle cx="662" cy="118" r="1.0"/>
+      <circle cx="628" cy="242" r="1.1"/>
+      <circle cx="498" cy="286" r="1.0"/>
+      <circle cx="222" cy="292" r="1.1"/>
+      <circle cx="96" cy="264" r="0.9"/>
+      <circle cx="718" cy="46" r="1.2"/>
+      <circle cx="1148" cy="48" r="1.1"/>
+      <circle cx="1156" cy="268" r="1.2"/>
+    </g>
+    <g class="stars-fast" fill="#fde68a">
+      <circle cx="364" cy="276" r="1.0"/>
+      <circle cx="548" cy="144" r="0.9"/>
+      <circle cx="696" cy="212" r="1.1"/>
+      <circle cx="748" cy="278" r="1.0"/>
+      <circle cx="1116" cy="74" r="1.0"/>
+      <circle cx="176" cy="284" r="0.9"/>
+    </g>
 
-  <!-- 3D DARK SUN SOLAR ECLIPSE (Layered Back -> Sphere -> Front for True 3D Depth!) -->
-  <g>
-    <!-- Layer 1: Volumetric Solar Corona + Rotating Plasma Rays -->
-    <circle class="corona-pulse" cx="955" cy="160" r="146" fill="url(#coronaOuter)"/>
-    <ellipse class="corona-spin" cx="955" cy="160" rx="112" ry="86" fill="url(#coronaSwirl)" opacity="0.65"/>
-    <circle class="corona-spin-rev" cx="955" cy="160" r="96" fill="none" stroke="#e8b974" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="4 10 18 10"/>
+    <!-- GARGANTUA-STYLE ANIMATED DARK STAR / BLACK HOLE (ZERO SATURN RINGS!) -->
+    <g>
+      <!-- 1. Broad Warm Relativistic Cosmic Haze -->
+      <ellipse class="aura-breathe" cx="940" cy="160" rx="220" ry="152" fill="url(#outerAura)"/>
 
-    <!-- Layer 2: Back Halves of Tilted 3D Orbital Rings (Pass BEHIND the Dark Sun Sphere!) -->
-    <g class="orbit-ring-tilt">
-      <g clip-path="url(#clipBackHalf)">
-        <ellipse cx="955" cy="160" rx="142" ry="42" fill="none" stroke="url(#ringBack)" stroke-width="2.4"/>
-        <ellipse cx="955" cy="160" rx="118" ry="33" fill="none" stroke="#7dd3fc" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="5 7"/>
+      <!-- 2. Bent Upper & Lower Gravitational Lensing Halo -->
+      <circle class="aura-breathe" cx="940" cy="160" r="126" fill="url(#lensingRing)"/>
+
+      <!-- 3. Swirling Relativistic Plasma Filaments Bending Around Event Horizon -->
+      <g class="lensing-spin-cw" filter="url(#glowSoft)" opacity="0.82">
+        <circle cx="940" cy="160" r="88" fill="none" stroke="#f5b942" stroke-width="5.5" stroke-dasharray="95 36 52 44 120 48" stroke-linecap="round"/>
+        <circle cx="940" cy="160" r="99" fill="none" stroke="#ea7b1a" stroke-width="3.2" stroke-dasharray="68 58 110 42 54 64" stroke-linecap="round" opacity="0.72"/>
+      </g>
+      <g class="lensing-spin-ccw" filter="url(#glowSoft)" opacity="0.76">
+        <circle cx="940" cy="160" r="81" fill="none" stroke="#fff3c4" stroke-width="3.8" stroke-dasharray="110 42 78 52" stroke-linecap="round"/>
+        <circle cx="940" cy="160" r="109" fill="none" stroke="#c2590a" stroke-width="2.4" stroke-dasharray="48 64 92 70" stroke-linecap="round" opacity="0.65"/>
+      </g>
+
+      <!-- 4. Outer Diffused Accretion Plasma Glow (Behind Sphere Edges) -->
+      <g class="plasma-shimmer">
+        <ellipse cx="940" cy="162" rx="236" ry="26" fill="url(#plasmaOuter)" filter="url(#blurHeavy)"/>
+      </g>
+
+      <!-- 5. Pure Pitch-Black Event Horizon Sphere -->
+      <circle cx="940" cy="160" r="68" fill="url(#eventHorizon)"/>
+
+      <!-- 6. Razor-Sharp White-Hot Photon Ring (Einstein Ring) -->
+      <circle cx="940" cy="160" r="69.5" fill="none" stroke="#fff7df" stroke-width="2.2" filter="url(#glowTight)" opacity="0.96"/>
+      <circle cx="940" cy="160" r="74" fill="none" stroke="#f5b942" stroke-width="1.3" opacity="0.58"/>
+
+      <!-- 7. Relativistic Front Plasma Stream Sweeping Across the Void Core -->
+      <g class="plasma-shimmer">
+        <!-- Soft luminous plasma body crossing the front of the black hole -->
+        <path d="M 712 162 Q 830 176 940 166 Q 1050 156 1175 152 Q 1060 174 940 180 Q 820 186 712 162 Z" fill="url(#plasmaStream)" filter="url(#glowSoft)" opacity="0.92"/>
+        <!-- White-hot relativistic core filament -->
+        <path d="M 744 164 Q 845 174 940 167 Q 1038 160 1152 154" fill="none" stroke="#fffbeb" stroke-width="2.6" stroke-linecap="round" filter="url(#glowTight)" opacity="0.95"/>
+        <!-- Secondary golden turbulent plasma wisp -->
+        <path d="M 730 170 Q 842 184 942 175 Q 1044 166 1164 160" fill="none" stroke="#f59e0b" stroke-width="2.0" stroke-linecap="round" opacity="0.72"/>
+
+        <!-- Live Relativistic Plasma Sparks Streaking Through the Accretion Flow -->
+        <circle r="2.6" fill="#fffbeb" filter="url(#glowTight)">
+          <animateMotion dur="3.4s" repeatCount="indefinite" path="M 732 164 Q 845 176 940 167 Q 1040 158 1160 153"/>
+        </circle>
+        <circle r="2.0" fill="#fde68a">
+          <animateMotion dur="4.8s" begin="1.4s" repeatCount="indefinite" path="M 748 171 Q 848 183 944 174 Q 1044 165 1154 159"/>
+        </circle>
       </g>
     </g>
 
-    <!-- Layer 3: Glowing Golden Corona Rim + 3D Shaded Black Lunar Sphere -->
-    <circle cx="955" cy="160" r="69" fill="none" stroke="#ffe19e" stroke-opacity="0.92" stroke-width="2.8"/>
-    <circle cx="955" cy="160" r="66" fill="url(#eclipseSphere)"/>
-    <!-- Subtle inner golden edge bounce on sphere curvature -->
-    <circle cx="955" cy="160" r="64.5" fill="none" stroke="#e8b974" stroke-opacity="0.25" stroke-width="1.5"/>
+    <!-- Left Architectural DarkSun Studio Brand Lockup -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">
+      <text x="68" y="88" fill="#e8ae4e" font-size="12.5" font-weight="700" letter-spacing="3.8">
+        OGUNNOWO OLUDARE  /  DARKSUN2003
+      </text>
 
-    <!-- Layer 4: Front Halves of Tilted 3D Orbital Rings (Cross IN FRONT OF the Sphere!) -->
-    <g class="orbit-ring-tilt">
-      <g clip-path="url(#clipFrontHalf)">
-        <ellipse cx="955" cy="160" rx="142" ry="42" fill="none" stroke="url(#ringFront)" stroke-width="2.8"/>
-        <ellipse cx="955" cy="160" rx="118" ry="33" fill="none" stroke="#7dd3fc" stroke-opacity="0.52" stroke-width="1.3" stroke-dasharray="5 7"/>
-      </g>
+      <text x="66" y="148" font-size="50" letter-spacing="2.4">
+        <tspan fill="#fafcff" font-weight="700">DARKSUN</tspan>
+        <tspan fill="#f5b942" font-weight="300" dx="14">STUDIO</tspan>
+      </text>
 
-      <!-- Live 3D Orbiting Satellite Particles Tracing the Elliptical Ring -->
-      <circle r="4.2" fill="#fff4d6">
-        <animateMotion dur="6.5s" repeatCount="indefinite" path="M 813 160 A 142 42 0 1 1 1097 160 A 142 42 0 1 1 813 160"/>
-      </circle>
-      <circle r="9" fill="#e8b974" opacity="0.35">
-        <animateMotion dur="6.5s" repeatCount="indefinite" path="M 813 160 A 142 42 0 1 1 1097 160 A 142 42 0 1 1 813 160"/>
-      </circle>
-      <circle r="3" fill="#7dd3fc">
-        <animateMotion dur="9.2s" repeatCount="indefinite" path="M 1073 160 A 118 33 0 1 0 837 160 A 118 33 0 1 0 1073 160"/>
-      </circle>
-    </g>
+      <rect x="68" y="172" width="290" height="2" fill="url(#goldRule)"/>
 
-    <!-- Layer 5: Diamond-Ring Solar Flare Glint -->
-    <g class="glint-flare">
-      <circle cx="907" cy="116" r="28" fill="url(#glint)"/>
-      <line x1="883" y1="116" x2="931" y2="116" stroke="#fff7df" stroke-width="1.4" stroke-opacity="0.85"/>
-      <line x1="907" y1="92" x2="907" y2="140" stroke="#fff7df" stroke-width="1.4" stroke-opacity="0.85"/>
+      <text x="68" y="212" fill="#d4dce8" font-size="20" font-weight="400" letter-spacing="0.4">
+        Django &amp; Full-Stack Software Engineering
+      </text>
+
+      <text x="68" y="248" fill="#94a3b8" font-size="12.5" font-weight="500" letter-spacing="2.2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+        PYTHON  /  DJANGO  /  DRF  /  POSTGRESQL  /  REDIS  /  REACT  /  3D WEB
+      </text>
     </g>
   </g>
 
-  <!-- Left Typography Block -->
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">
-    <text x="64" y="88" fill="#e8b974" font-size="13" font-weight="600" letter-spacing="3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-      DARKSUN2003 / LAGOS, NIGERIA
-    </text>
-
-    <text x="64" y="148" fill="#f8fafc" font-size="48" font-weight="700" letter-spacing="1.5">
-      OGUNNOWO OLUDARE
-    </text>
-
-    <text x="64" y="190" fill="#cbd5e1" font-size="21" font-weight="400">
-      Django &amp; Full-Stack Software Engineer
-    </text>
-
-    <rect x="64" y="214" width="440" height="2" fill="url(#goldLine)"/>
-
-    <text x="64" y="252" fill="#94a3b8" font-size="13.5" font-weight="500" letter-spacing="0.8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-      Python  |  Django 5  |  DRF  |  PostgreSQL  |  Redis  |  React  |  TypeScript  |  HTMX
-    </text>
-  </g>
+  <!-- Crisp Subtle Molten-Gold Frame Border -->
+  <rect x="1" y="1" width="1198" height="318" rx="13" fill="none" stroke="#f5b942" stroke-opacity="0.22" stroke-width="1.5"/>
 </svg>
